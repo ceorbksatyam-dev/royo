@@ -1,0 +1,56 @@
+<!-- ROYO Bottom Menu -->
+<style>
+body{padding-bottom:72px}
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:90;background:#fff;border-top:1px solid #e5e7eb;display:flex;justify-content:space-around;padding:7px 2px calc(7px + env(safe-area-inset-bottom));box-shadow:0 -3px 14px rgba(0,0,0,.08)}
+.bottom-nav button{flex:1;background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:600;color:#6b7280;cursor:pointer}
+.bottom-nav button i{font-size:21px;line-height:1}
+.bottom-nav button.active{color:#ee2e24}
+@media(min-width:768px){.bottom-nav{max-width:520px;margin:auto;border-radius:18px 18px 0 0}}
+</style>
+
+<nav class="bottom-nav">
+<button class="bn-btn active" onclick="bnGo(this,'home')">
+<i class="fa-regular fa-house"></i>Home
+</button>
+<button class="bn-btn" onclick="bnSearch(this)">
+<i class="fa-solid fa-magnifying-glass"></i>Search
+</button>
+<button class="bn-btn" onclick="bnGo(this,'owner')">
+<i class="fa-solid fa-suitcase"></i>Post
+</button>
+<button class="bn-btn" onclick="bnOffers(this)">
+<i class="fa-solid fa-percent"></i>Offers
+</button>
+<button class="bn-btn" onclick="bnGo(this,'auth')">
+<i class="fa-regular fa-user"></i>Account
+</button>
+</nav>
+
+<script>
+function bnActive(btn){
+  document.querySelectorAll('.bn-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function bnGo(btn,page){
+  bnActive(btn);
+  show(page);
+}
+function bnSearch(btn){
+  bnActive(btn);
+  show('home');
+  setTimeout(()=>{
+    const s=document.getElementById('searchInput');
+    s.scrollIntoView({behavior:'smooth',block:'center'});
+    s.focus();
+  },150);
+}
+function bnOffers(btn){
+  bnActive(btn);
+  show('home');
+  setTimeout(()=>{
+    document.getElementById('stayGrid').scrollIntoView({behavior:'smooth'});
+    alert('🎉 ROYO Offers: Room par up to 44% OFF chal raha hai!');
+  },150);
+}
+</script>
+<!-- ROYO Bottom Menu Khatam -->
