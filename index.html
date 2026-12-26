@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROYO STAYHUB - Room, PG, Hostel, Flat, Dukan in Ballia, Mau, Ghazipur, Varanasi</title>
+<meta name="description" content="ROYO STAYHUB par UP me sasta Room, PG, Hostel, Flat aur Dukan kiraye par lo. Ballia, Mau, Ghazipur, Varanasi, Prayagraj, Lucknow, Kanpur me verified room, malik se seedha baat karo, Pay at Property.">
+<meta name="keywords" content="ROYO STAYHUB, room in Ballia, PG in Ballia, room in Mau, room in Ghazipur, dukan kiraye par Ballia, shop for rent Mau, room in Varanasi, PG near BHU, hostel in UP, flat for rent UP">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Mr. Satyam and Mr. Shivam, ROYO STAYHUB">
+<link rel="canonical" href="https://ceorbksatyam-dev.github.io/royo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ROYO STAYHUB">
+<meta property="og:title" content="ROYO STAYHUB - Room, PG, Dukan in UP">
+<meta property="og:description" content="Ballia, Mau, Ghazipur, Varanasi me Room, PG, Hostel, Flat, Dukan. Malik se seedha baat karo, Pay at Property.">
+<meta property="og:url" content="https://ceorbksatyam-dev.github.io/royo/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ROYO STAYHUB - Room, PG, Dukan in UP">
+<meta name="twitter:description" content="Ballia, Mau, Ghazipur, Varanasi me sasta Room, PG, Hostel, Flat, Dukan kiraye par.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"ROYO STAYHUB","url":"https://ceorbksatyam-dev.github.io/royo/","description":"UP me Room, PG, Hostel, Flat aur Dukan kiraye par. Ballia, Mau, Ghazipur, Varanasi, Prayagraj, Lucknow, Kanpur.","founder":[{"@type":"Person","name":"Mr. Satyam"},{"@type":"Person","name":"Mr. Shivam"}],"areaServed":["Ballia","Mau","Ghazipur","Varanasi","Prayagraj","Lucknow","Kanpur"]}
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script>
+window.show=function(id){document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));var el=document.getElementById(id);if(el)el.classList.remove('hidden');window.scrollTo(0,0);var map={home:0,owner:2,auth:4};if(map[id]!==undefined){document.querySelectorAll('.bn-btn').forEach(function(b,i){b.classList.toggle('active',i===map[id]);});}};
+window.bnActive=function(btn){document.querySelectorAll('.bn-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');};
+window.bnGo=function(btn,page){bnActive(btn);show(page);};
+window.bnSearch=function(btn){bnActive(btn);show('home');setTimeout(function(){var s=document.getElementById('searchInput');if(s){s.scrollIntoView({behavior:'smooth',block:'center'});s.focus();}},150);};
+window.bnOffers=function(btn){bnActive(btn);show('home');setTimeout(function(){var g=document.getElementById('stayGrid');if(g)g.scrollIntoView({behavior:'smooth'});alert('🎉 ROYO STAYHUB Offers: Room par up to 44% OFF chal raha hai!');},150);};
+window.toggleFilters=function(){var el=document.getElementById('moreFilters');el.classList.toggle('hidden');document.getElementById('arrow').innerText=el.classList.contains('hidden')?'▼':'▲';};
+window.goCity=function(dist){show('home');setTimeout(function(){if(window.setDistValue)setDistValue(dist);var g=document.getElementById('stayGrid');if(g)g.scrollIntoView({behavior:'smooth'});},50);};
+window.callNow=function(phone){var n=String(phone||'').replace(/\D/g,'');if(n.length>10)n=n.slice(-10);if(n.length!==10){alert('Is room ka number sahi nahi dala hai: '+phone);return;}window.location.href='tel:+91'+n;};
+window.nearbyMe=function(){show('home');if(window.setDistValue)setDistValue('all');setTimeout(function(){var g=document.getElementById('stayGrid');if(g)g.scrollIntoView({behavior:'smooth'});},50);};
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+body{font-family:'Inter',sans-serif;background:#f3f5f7;overflow-x:hidden;color:#222;padding-bottom:72px}
+#stayGrid{display:grid!important;width:100%!important;grid-template-columns:1fr!important;gap:18px!important}
+@media(min-width:640px){#stayGrid{grid-template-columns:repeat(2,1fr)!important}}
+@media(min-width:1024px){#stayGrid{grid-template-columns:repeat(3,1fr)!important}}
+.stay-card{width:100%!important;max-width:100%!important;transition:.2s;scroll-margin-top:80px}
+.stay-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.16)}
+.no-scrollbar::-webkit-scrollbar{display:none}
+.hero-bg{background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600') center/cover}
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:90;background:#fff;border-top:1px solid #e5e7eb;display:flex;justify-content:space-around;padding:7px 2px calc(7px + env(safe-area-inset-bottom));box-shadow:0 -3px 14px rgba(0,0,0,.08)}
+.bottom-nav button{flex:1;background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:600;color:#6b7280;cursor:pointer}
+.bottom-nav button i{font-size:21px;line-height:1}
+.bottom-nav button.active{color:#ee2e24}
+@media(min-width:768px){.bottom-nav{max-width:520px;margin:auto;border-radius:18px 18px 0 0}}
+</style>
+</head>
+<body>
+<div class="min-h-screen">
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center gap-2">
+<div class="leading-none shrink-0">
+<span class="text-[26px] sm:text-[30px] font-black tracking-tighter text-[#ee2e24]">ROYO</span>
+<span class="text-[17px] sm:text-[20px] font-black tracking-tight text-black">STAYHUB</span>
+<p class="text-[10px] text-gray-500 font-semibold mt-0.5">UP ke best rooms</p>
+</div>
+<div class="flex items-center gap-1 sm:gap-2">
+<button onclick="show('home')" class="hidden sm:block px-3 py-2 hover:bg-gray-100 rounded text-[12px] font-bold">Home</button>
+<button onclick="show('owner')" class="hidden sm:block px-3 py-2 hover:bg-gray-100 rounded text-[12px] font-bold">Post Property</button>
+<button onclick="show('admin')" class="px-2 sm:px-3 py-2 hover:bg-gray-100 rounded text-[12px] font-bold">Admin</button>
+<button onclick="show('auth')" class="ml-1 bg-[#ee2e24] text-white px-3 sm:px-4 py-2 rounded text-[12px] font-bold whitespace-nowrap"><i class="fa-solid fa-user"></i> Login</button>
+</div>
+</div>
+<div class="border-t hidden md:block">
+<div class="max-w-7xl mx-auto px-4 py-2 flex gap-6 text-[13px] text-gray-700 overflow-x-auto no-scrollbar">
+<button onclick="goCity('varanasi')" class="whitespace-nowrap hover:text-[#ee2e24] font-semibold">Varanasi</button>
+<button onclick="goCity('prayagraj')" class="whitespace-nowrap hover:text-[#ee2e24] font-semibold">Prayagraj</button>
+<button onclick="goCity('lucknow')" class="whitespace-nowrap hover:text-[#ee2e24] font-semibold">Lucknow</button>
+<button onclick="goCity('kanpur')" class="whitespace-nowrap hover:text-[#ee2e24] font-semibold">Kanpur</button>
+<button onclick="goCity('ballia')" class="whitespace-nowrap hover:text-[#ee2e24] font-semibold">Ballia</button>
+<button onclick="goCity('mau')" class="whitespace-nowrap hover:text-[#ee2e24] font-semibold">Mau</button>
+<button onclick="goCity('ghazipur')" class="whitespace-nowrap hover:text-[#ee2e24] font-semibold">Ghazipur</button>
+<span class="whitespace-nowrap text-gray-400">|</span>
+<span class="whitespace-nowrap">Free Cancellation</span><span class="whitespace-nowrap">Pay at Property</span><span class="whitespace-nowrap">Verified Rooms</span>
+</div></div>
+</header>
+
+<section id="home" class="w-full">
+<!-- DUSRA PAGE -->
+<div style="background:#fdf3e3;padding:14px 16px 0">
+  <div style="display:flex;align-items:center;justify-content:space-between">
+    <span onclick="openMenu()" style="font-size:26px;font-weight:900;cursor:pointer">☰</span>
+    <div style="line-height:1;text-align:center">
+      <span style="font-size:38px;font-weight:900;letter-spacing:-2px;color:#d9232e">ROYO</span>
+      <span style="font-size:19px;font-weight:900;color:#111">STAYHUB</span>
+    </div>
+    <span onclick="show('auth')" style="font-size:22px;cursor:pointer">👤</span>
+  </div>
+  <!-- SARA SEARCH CONTROL IS UPAR WALI KO DIYA HAI -->
+  <div style="background:#fff;border-radius:999px;padding:14px 20px;margin-top:16px;display:flex;gap:14px;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.06)">
+    <span onclick="applyFilter();document.getElementById('stayGrid').scrollIntoView({behavior:'smooth'})" style="font-size:26px;cursor:pointer">🔍</span>
+    <div style="flex:1">
+      <input id="searchInput" oninput="applyFilter()" onkeydown="if(event.key==='Enter'){applyFilter();document.getElementById('stayGrid').scrollIntoView({behavior:'smooth'});}" placeholder="Search for city, location or room" style="width:100%;border:0;outline:0;font-size:17px;font-weight:800;color:#111;background:transparent">
+      <p id="searchDate" style="margin:2px 0 0;font-size:14px;color:#666"></p>
+    </div>
+  </div>
+  <!-- SARA DISTRICT CONTROL IN UPAR WALE GOL WALE KO DIYA HAI -->
+  <div style="display:flex;gap:18px;overflow-x:auto;padding:20px 2px 6px" class="no-scrollbar">
+    <div onclick="nearbyMe()" style="text-align:center;min-width:78px;cursor:pointer">
+      <div style="width:78px;height:78px;border-radius:50%;background:#222;color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px">➤</div>
+      <p style="font-size:14px;margin:8px 0 0">Nearby</p>
+    </div>
+    <div onclick="goCity('varanasi')" style="text-align:center;min-width:78px;cursor:pointer"><img src="https://images.unsplash.com/photo-1561361513-2d9a50f0dc84?w=300" style="width:78px;height:78px;border-radius:50%;object-fit:cover"><p style="font-size:14px;margin:8px 0 0">Varanasi</p></div>
+    <div onclick="goCity('ballia')" style="text-align:center;min-width:78px;cursor:pointer"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=300" style="width:78px;height:78px;border-radius:50%;object-fit:cover"><p style="font-size:14px;margin:8px 0 0">Ballia</p></div>
+    <div onclick="goCity('mau')" style="text-align:center;min-width:78px;cursor:pointer"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=300" style="width:78px;height:78px;border-radius:50%;object-fit:cover"><p style="font-size:14px;margin:8px 0 0">Mau</p></div>
+    <div onclick="goCity('ghazipur')" style="text-align:center;min-width:78px;cursor:pointer"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=300" style="width:78px;height:78px;border-radius:50%;object-fit:cover"><p style="font-size:14px;margin:8px 0 0">Ghazipur</p></div>
+    <div onclick="goCity('lucknow')" style="text-align:center;min-width:78px;cursor:pointer"><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=300" style="width:78px;height:78px;border-radius:50%;object-fit:cover"><p style="font-size:14px;margin:8px 0 0">Lucknow</p></div>
+    <div onclick="goCity('prayagraj')" style="text-align:center;min-width:78px;cursor:pointer"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=300" style="width:78px;height:78px;border-radius:50%;object-fit:cover"><p style="font-size:14px;margin:8px 0 0">Prayagraj</p></div>
+    <div onclick="goCity('kanpur')" style="text-align:center;min-width:78px;cursor:pointer"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=300" style="width:78px;height:78px;border-radius:50%;object-fit:cover"><p style="font-size:14px;margin:8px 0 0">Kanpur</p></div>
+  </div>
+  <!-- FILTERS GOL DISTRICT KE THEEK NEECHE -->
+  <div class="flex gap-2" style="margin-top:16px">
+  <button onclick="toggleFilters()" class="flex-1 bg-white border rounded-lg py-3 text-xs font-black shadow-sm">🔍 Filters • <span id="filterCount">All</span> <span id="arrow">▼</span></button>
+  <button onclick="clearAllFilters()" class="px-5 py-3 bg-black text-white rounded-lg text-[11px] font-bold">Clear</button>
+  </div>
+  <div style="background:linear-gradient(90deg,#0b4f3a,#127a55);border-radius:16px 16px 0 0;margin-top:16px;padding:18px;color:#fff;display:flex;justify-content:space-between;align-items:center">
+    <div>
+      <p style="margin:0;font-size:13px;font-weight:800;letter-spacing:1px">EXTRA UP TO</p>
+      <p style="margin:0;font-size:34px;font-weight:900;color:#ffd54a">44% OFF</p>
+      <p style="margin:0;font-size:12px">Room, PG, Hostel, Flat, Dukan par</p>
+    </div>
+    <div style="font-size:52px">🏠</div>
+  </div>
+</div>
+<div style="background:#fff;padding:22px 16px 4px">
+  <h2 style="font-size:26px;font-weight:900;margin:0 0 6px">UP ke 75 District + Patna</h2>
+  <p style="font-size:13px;color:#666;margin:0 0 16px">Apna district dabao, wahi ke Room, PG, Dukan dikhenge</p>
+  <div id="allDistricts" class="no-scrollbar" style="display:flex;gap:10px;overflow-x:auto;padding-bottom:6px"></div>
+  <script>
+  (function(){
+    var districts=["Agra","Aligarh","Ambedkar Nagar","Amethi","Amroha","Auraiya","Ayodhya","Azamgarh","Bagpat","Bahraich","Ballia","Balrampur","Banda","Barabanki","Bareilly","Basti","Bhadohi","Bijnor","Budaun","Bulandshahr","Chandauli","Chitrakoot","Deoria","Etah","Etawah","Farrukhabad","Fatehpur","Firozabad","Gautam Buddha Nagar","Ghaziabad","Ghazipur","Gonda","Gorakhpur","Hamirpur","Hapur","Hardoi","Hathras","Jalaun","Jaunpur","Jhansi","Kannauj","Kanpur Dehat","Kanpur Nagar","Kasganj","Kaushambi","Kushinagar","Lakhimpur Kheri","Lalitpur","Lucknow","Maharajganj","Mahoba","Mainpuri","Mathura","Mau","Meerut","Mirzapur","Moradabad","Muzaffarnagar","Patna","Pilibhit","Pratapgarh","Prayagraj","Raebareli","Rampur","Saharanpur","Sambhal","Sant Kabir Nagar","Shahjahanpur","Shamli","Shravasti","Siddharthnagar","Sitapur","Sonbhadra","Sultanpur","Unnao","Varanasi"];
+    function slug(name){if(name==="Kanpur Nagar")return "kanpur";return name.toLowerCase().replace(/ /g,"-");}
+    var box=document.getElementById('allDistricts');
+    districts.forEach(function(name){
+      var b=document.createElement('button');
+      b.innerText=name;
+      b.style.cssText="background:#fdf3e3;border:1px solid #f0d9ae;border-radius:999px;padding:12px 18px;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap;flex:0 0 auto";
+      b.onclick=function(){goCity(slug(name));};
+      box.appendChild(b);
+    });
+    document.addEventListener('DOMContentLoaded',function(){
+      var sel=document.getElementById('pDist');
+      if(sel){sel.innerHTML=districts.map(function(name){return '<option value="'+slug(name)+'">'+name+'</option>';}).join('');sel.value='ballia';}
+    });
+  })();
+  </script>
+  <h2 style="font-size:26px;font-weight:900;margin:22px 0 16px">Explore ROYO STAYHUB</h2>
+  <div style="display:flex;gap:14px;overflow-x:auto;padding-bottom:8px" class="no-scrollbar">
+    <div onclick="document.getElementById('stayGrid').scrollIntoView({behavior:'smooth'})" style="position:relative;min-width:240px;cursor:pointer"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700" style="width:240px;height:150px;border-radius:16px;object-fit:cover"><p style="position:absolute;left:14px;bottom:10px;color:#fff;font-size:22px;font-weight:900;margin:0;text-shadow:0 2px 6px #000">Room & PG</p></div>
+    <div onclick="document.getElementById('stayGrid').scrollIntoView({behavior:'smooth'})" style="position:relative;min-width:240px;cursor:pointer"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=700" style="width:240px;height:150px;border-radius:16px;object-fit:cover"><p style="position:absolute;left:14px;bottom:10px;color:#fff;font-size:22px;font-weight:900;margin:0;text-shadow:0 2px 6px #000">Flat & Hostel</p></div>
+    <div onclick="document.getElementById('stayGrid').scrollIntoView({behavior:'smooth'})" style="position:relative;min-width:240px;cursor:pointer"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=700" style="width:240px;height:150px;border-radius:16px;object-fit:cover"><p style="position:absolute;left:14px;bottom:10px;color:#fff;font-size:22px;font-weight:900;margin:0;text-shadow:0 2px 6px #000">🏪 Dukan</p></div>
+  </div>
+</div>
+<script>
+(function(){var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];var a=new Date(),b=new Date(Date.now()+86400000);document.getElementById('searchDate').innerText=a.getDate()+' '+m[a.getMonth()]+' - '+b.getDate()+' '+m[b.getMonth()]+' · 1 guest';})();
+</script>
+<!-- DUSRA PAGE KHATAM -->
+
+<!-- BADI PHOTO WALA HISSA, ISME SEARCH NAHI HAI -->
+<div class="hero-bg text-white">
+<div class="max-w-7xl mx-auto px-4 py-12 md:py-16 text-center">
+<h1 class="text-3xl md:text-5xl font-black drop-shadow">UP me Top Rated Rooms, Sabse Kam Daam Me</h1>
+<p class="mt-3 text-sm md:text-lg font-semibold">Room, PG, Hostel, Flat, Dukan • Free Cancellation • Malik se seedha baat karo</p>
+<div class="flex justify-center gap-2 mt-5 flex-wrap text-[11px] font-bold">
+<span class="bg-white/20 backdrop-blur px-3 py-1.5 rounded-full">✓ Verified Property</span>
+<span class="bg-white/20 backdrop-blur px-3 py-1.5 rounded-full">✓ Pay at Property</span>
+<span class="bg-white/20 backdrop-blur px-3 py-1.5 rounded-full">✓ Free Cancellation</span>
+</div>
+</div></div>
+
+<!-- ISKE NEECHE SAB FEATURE WAISE HI HAIN, FILTERS UPAR CHALA GAYA -->
+<div class="max-w-7xl mx-auto px-4 py-5">
+<div class="flex items-end justify-between mt-2 mb-4">
+<div><h3 class="text-xl md:text-2xl font-black"><span id="resultCount">Loading...</span> Live Stays in UP</h3><p class="text-xs text-gray-500 mt-1">Taxes aur booking charges alag ho sakte hain • Rent malik ke hisab se</p></div>
+<span class="hidden sm:block bg-red-50 text-[#ee2e24] text-[11px] font-black px-3 py-2 rounded">UP TO 60% OFF</span>
+</div>
+<div id="loadingMsg" class="text-center py-10 text-sm text-gray-500">⏳ Stays load ho rahe hain...</div>
+<div class="w-full" id="stayGrid"></div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-10">
+<div class="bg-white rounded-xl p-5 text-center shadow-sm"><div class="text-2xl">🛏️</div><p class="font-black text-sm mt-2">Saaf Room</p><p class="text-[11px] text-gray-500">Roz safai wale stays</p></div>
+<div class="bg-white rounded-xl p-5 text-center shadow-sm"><div class="text-2xl">📶</div><p class="font-black text-sm mt-2">Free Wi-Fi</p><p class="text-[11px] text-gray-500">Padhai aur kaam ke liye</p></div>
+<div class="bg-white rounded-xl p-5 text-center shadow-sm"><div class="text-2xl">💵</div><p class="font-black text-sm mt-2">Pay at Property</p><p class="text-[11px] text-gray-500">Pehle room dekho</p></div>
+<div class="bg-white rounded-xl p-5 text-center shadow-sm"><div class="text-2xl">✅</div><p class="font-black text-sm mt-2">Verified</p><p class="text-[11px] text-gray-500">Asli photo, asli rate</p></div>
+</div>
+<div class="mt-8 bg-white rounded-2xl p-6 shadow-sm"><h2 class="text-xl font-black text-center">Our Founders 👑</h2><div class="flex justify-center gap-4 mt-5 flex-wrap"><div class="text-center border rounded-2xl p-5 w-40"><div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center font-black text-xl mx-auto">S</div><h3 class="font-black mt-3 text-sm">Mr. Satyam</h3><p class="text-[11px] text-gray-500 font-bold">Co-Founder</p></div><div class="text-center border rounded-2xl p-5 w-40"><div class="w-16 h-16 bg-[#ee2e24] text-white rounded-full flex items-center justify-center font-black text-xl mx-auto">S</div><h3 class="font-black mt-3 text-sm">Mr. Shivam</h3><p class="text-[11px] text-gray-500 font-bold">Co-Founder</p></div></div><p class="text-[11px] text-center mt-4 text-gray-600 font-bold">Founded by Mr. Satyam & Mr. Shivam | ROYO STAYHUB - UP's Room Search Platform</p></div>
+<div class="mt-8 bg-white rounded-2xl p-6 shadow-sm text-xs text-gray-600 leading-6">
+<h2 class="text-base font-black text-black">ROYO STAYHUB par Room, PG aur Dukan kiraye par</h2>
+<p class="mt-2">Ballia me room, Mau me PG, Ghazipur me hostel, Varanasi me BHU ke paas room, Prayagraj, Lucknow aur Kanpur me flat aur dukan kiraye par dhundho. ROYO STAYHUB par malik se seedha baat karo, pehle room ya dukan dekho, phir paisa do.</p>
+</div>
+</div>
+<footer class="bg-[#1a1a1a] text-white mt-10">
+<div class="max-w-7xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8">
+<div><div class="text-2xl font-black"><span class="text-[#ee2e24]">ROYO</span> <span class="text-white">STAYHUB</span></div><p class="text-xs text-gray-400 mt-2">UP me room, PG, hostel, flat aur dukan dhundhne ka asaan tareeka.</p></div>
+<div><p class="font-black text-sm mb-3">Popular Cities</p><p class="text-xs text-gray-400 leading-6">Varanasi<br>Prayagraj<br>Lucknow<br>Kanpur<br>Ballia<br>Mau<br>Ghazipur</p></div>
+<div><p class="font-black text-sm mb-3">Company</p><p class="text-xs text-gray-400 leading-6">Founded by Mr. Satyam & Mr. Shivam<br>Made in UP ❤️<br>ROYO STAYHUB © 2026</p></div>
+</div></footer>
+</section>
+
+<section id="auth" class="hidden p-4 max-w-md mx-auto"><div class="bg-white rounded-2xl p-6 shadow mt-6"><div class="text-3xl font-black text-center"><span class="text-[#ee2e24]">ROYO</span> <span class="text-black">STAYHUB</span></div><h1 class="text-xl font-black text-center mt-2">Login / Signup</h1><p class="text-xs text-gray-500 text-center mt-1">Booking ke liye login karo</p><div id="authForm"><input id="uName" class="w-full mt-5 border rounded-lg px-4 py-3 text-sm" placeholder="Full Name"><input id="uMobile" class="w-full mt-3 border rounded-lg px-4 py-3 text-sm" placeholder="+91 Mobile Number"><input id="uEmail" class="w-full mt-3 border rounded-lg px-4 py-3 text-sm" placeholder="Email Address"><button onclick="doSignup()" class="w-full bg-[#ee2e24] text-white py-3.5 rounded-lg font-black mt-4">Continue 🚀</button></div><div id="userInfo" class="hidden text-center mt-4"><h2 class="font-black text-lg">Hi, <span id="displayName"></span> 👋</h2><p class="text-xs text-gray-500" id="displayEmail"></p><button onclick="show('home')" class="w-full mt-4 bg-black text-white py-3 rounded-lg text-sm font-bold">Go to Home</button><button onclick="logout()" class="mt-3 text-xs border px-4 py-1.5 rounded-full">Logout</button></div></div></section>
+
+<section id="owner" class="hidden p-4 max-w-xl mx-auto"><div class="bg-white rounded-2xl p-6 shadow mt-4"><h2 class="text-xl font-black">Post Your Property 🚀</h2><p class="text-xs text-gray-500">Apna room / dukan ROYO STAYHUB par live karo</p><div class="grid grid-cols-2 gap-3 mt-4"><select id="pType" class="border rounded-lg px-3 py-3 text-sm"><option value="room">Room</option><option value="pg">PG</option><option value="hostel">Hostel</option><option value="flat">Flat</option><option value="dukan">🏪 Dukan</option></select><select id="pDist" class="border rounded-lg px-3 py-3 text-sm"><option value="varanasi">Varanasi</option><option value="prayagraj">Prayagraj</option><option value="lucknow">Lucknow</option><option value="kanpur">Kanpur</option><option value="ballia">Ballia</option><option value="mau">Mau</option><option value="ghazipur">Ghazipur</option></select><select id="pFor" class="col-span-2 border rounded-lg px-3 py-3 text-sm bg-red-50 font-bold"><option value="boy">👦 Boy</option><option value="girl">👧 Girl</option><option value="family">👨‍👩‍👧‍👦 Family</option><option value="other">👤 Other / Dukan ke liye</option></select><select id="pPersons" class="col-span-2 border rounded-lg px-3 py-3 text-sm bg-green-50 font-black"><option value="1">👤 Single - 1 Person</option><option value="2">👥 Double - 2 Persons</option><option value="3">👥 Triple - 3 Persons</option><option value="4">👥 4 Persons</option><option value="5">👥 5 Persons</option><option value="6">👥 6 Persons</option><option value="7">👥 7 Persons</option><option value="8">👥 8 Persons</option><option value="9">👥 9 Persons</option><option value="10">👥 10 Persons</option></select><input id="pCity" class="border rounded-lg px-3 py-3 text-sm" placeholder="City"><input id="pArea" class="border rounded-lg px-3 py-3 text-sm" placeholder="Area"><input id="pRent" class="border rounded-lg px-3 py-3 text-sm bg-red-50 font-black" placeholder="Rent - Owner apne hisab se"><input id="pPhone" class="border rounded-lg px-3 py-3 text-sm" placeholder="Phone"><input id="pTotal" type="number" class="border rounded-lg px-3 py-3 text-sm" placeholder="Total Rooms / Dukan?"><input id="pAvailable" type="number" class="border rounded-lg px-3 py-3 text-sm" placeholder="Khali Kitne?"><select id="pDistanceFrom" class="border rounded-lg px-3 py-3 text-sm"><option value="BHU">BHU se</option><option value="Station">Station se</option><option value="City">City se</option><option value="Market">Market se</option></select><input id="pDistance" type="number" class="border rounded-lg px-3 py-3 text-sm" placeholder="KM?"><select id="pFloor" class="col-span-2 border rounded-lg px-3 py-3 text-sm"><option value="Ground Floor">Ground Floor</option><option value="1st Floor">1st Floor</option><option value="2nd Floor">2nd Floor</option></select><input id="pTitle" class="col-span-2 border rounded-lg px-3 py-3 text-sm" placeholder="Title - jaise Market me Dukan"><input id="pLocation" class="col-span-2 border rounded-lg px-3 py-3 text-sm" placeholder="Full Location"><input id="pImage" class="col-span-2 border rounded-lg px-3 py-3 text-sm" type="file" accept="image/*" multiple><div id="imgPreview" class="col-span-2 hidden grid grid-cols-4 gap-2"></div><p id="postStatus" class="col-span-2 text-xs text-center font-bold text-[#ee2e24]"></p><button type="button" onclick="clearPhotos()" id="clearPhotoBtn" class="hidden col-span-2 text-[11px] border rounded-full py-1">❌ Clear All Photos</button></div><div class="mt-4"><p class="text-xs font-black mb-2">Features:</p><div class="grid grid-cols-3 gap-2 text-[11px]"><label class="border rounded-full px-3 py-1.5"><input type="checkbox" value="WiFi" class="feat"> WiFi</label><label class="border rounded-full px-3 py-1.5"><input type="checkbox" value="AC" class="feat"> AC</label><label class="border rounded-full px-3 py-1.5"><input type="checkbox" value="Food" class="feat"> Food</label><label class="border rounded-full px-3 py-1.5"><input type="checkbox" value="Shutter" class="feat"> Shutter</label><label class="border rounded-full px-3 py-1.5"><input type="checkbox" value="Road Side" class="feat"> Road Side</label><label class="border rounded-full px-3 py-1.5"><input type="checkbox" value="Godown" class="feat"> Godown</label></div></div><button onclick="postProperty()" id="postBtn" class="w-full bg-[#ee2e24] text-white py-3.5 rounded-lg font-black mt-6">🚀 Post Now - Rent Malik ke hisab se</button></div></section>
+
+<section id="admin" class="hidden p-4 max-w-6xl mx-auto"><div class="bg-white rounded-2xl p-6 shadow mt-4 max-w-md mx-auto" id="adminLoginBox"><h2 class="text-xl font-black text-center">Admin Login 🔐</h2><p class="text-xs text-gray-500 text-center mt-1">ROYO STAYHUB</p><input id="adminPass" type="password" class="w-full mt-4 border rounded-lg px-4 py-3 text-sm" placeholder="Enter Admin Password"><button onclick="checkAdmin()" class="w-full bg-black text-white py-3 rounded-lg font-black mt-3">Login</button></div><div id="adminPanel" class="hidden"><div class="flex justify-between items-center"><h2 class="text-xl font-black">Admin Panel 🛠️</h2><button onclick="logoutAdmin()" class="text-xs border px-3 py-1.5 rounded-full bg-white">Logout</button></div><div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6" id="adminGrid"></div></div></section>
+</div>
+
+<div id="moreFilters" class="hidden fixed inset-0 z-[99] bg-black/50 flex items-end" onclick="if(event.target.id==='moreFilters') toggleFilters()">
+<div class="bg-white w-full rounded-t-[24px] p-4 max-h-[85vh] overflow-y-auto">
+<div class="w-12 h-1.5 bg-gray-300 rounded-full mx-auto mb-3"></div>
+<div class="flex justify-between items-center mb-3"><h3 class="font-black text-sm">Filters 👇</h3><button onclick="toggleFilters()" class="text-xs border px-3 py-1 rounded-full">✕ Band</button></div>
+<div id="step1" class="bg-red-50 rounded-xl p-3 mb-3 border border-red-200"><p class="text-[12px] font-black mb-2">Step 1️⃣ : Kaunsa chahiye? 🏠</p><div class="flex gap-2 flex-wrap"><button data-cat="all" onclick="setCatStep(this)" class="cat-btn px-4 py-2 bg-[#ee2e24] text-white rounded-full text-xs font-bold">🏠 All</button><button data-cat="room" onclick="setCatStep(this)" class="cat-btn px-4 py-2 bg-white border rounded-full text-xs font-bold">Room</button><button data-cat="pg" onclick="setCatStep(this)" class="cat-btn px-4 py-2 bg-white border rounded-full text-xs font-bold">PG</button><button data-cat="hostel" onclick="setCatStep(this)" class="cat-btn px-4 py-2 bg-white border rounded-full text-xs font-bold">Hostel</button><button data-cat="flat" onclick="setCatStep(this)" class="cat-btn px-4 py-2 bg-white border rounded-full text-xs font-bold">Flat</button><button data-cat="dukan" onclick="setCatStep(this)" class="cat-btn px-4 py-2 bg-white border rounded-full text-xs font-bold">🏪 Dukan</button></div></div>
+<div id="step2" class="hidden bg-gray-50 rounded-xl p-3 mb-3 border"><p class="text-[12px] font-black mb-2">Step 2️⃣ : Kis ke liye? 👤</p><div class="flex gap-2 flex-wrap"><button data-for="all" onclick="setForStep(this)" class="for-btn px-4 py-2 bg-black text-white rounded-full text-xs font-bold">All</button><button data-for="boy" onclick="setForStep(this)" class="for-btn px-4 py-2 bg-white border rounded-full text-xs font-bold">👦 Boy</button><button data-for="girl" onclick="setForStep(this)" class="for-btn px-4 py-2 bg-white border rounded-full text-xs font-bold">👧 Girl</button><button data-for="family" onclick="setForStep(this)" class="for-btn px-4 py-2 bg-white border rounded-full text-xs font-bold">👨‍👩‍👧‍👦 Family</button><button data-for="other" onclick="setForStep(this)" class="for-btn px-4 py-2 bg-white border rounded-full text-xs font-bold">👤 Other / Dukan</button></div></div>
+<div id="step3" class="hidden bg-green-50 rounded-xl p-3 mb-3 border border-green-200"><p class="text-[12px] font-black mb-2">Step 3️⃣ : Kitne Log? 👥</p><div class="flex gap-2 flex-wrap"><button data-persons="all" onclick="setPersonsStep(this)" class="persons-btn px-3 py-2 bg-[#1ab64f] text-white rounded-full text-xs font-bold">All Persons</button><button data-persons="1" onclick="setPersonsStep(this)" class="persons-btn px-3 py-2 bg-white border rounded-full text-xs font-bold">Single (1)</button><button data-persons="2" onclick="setPersonsStep(this)" class="persons-btn px-3 py-2 bg-white border rounded-full text-xs font-bold">Double (2)</button><button data-persons="3" onclick="setPersonsStep(this)" class="persons-btn px-3 py-2 bg-white border rounded-full text-xs font-bold">3 Persons</button><button data-persons="4" onclick="setPersonsStep(this)" class="persons-btn px-3 py-2 bg-white border rounded-full text-xs font-bold">4 Persons</button><button data-persons="5" onclick="setPersonsStep(this)" class="persons-btn px-3 py-2 bg-white border rounded-full text-xs font-bold">5 Persons</button><button data-persons="10" onclick="setPersonsStep(this)" class="persons-btn px-3 py-2 bg-white border rounded-full text-xs font-bold">6-10 Persons</button></div></div>
+<div class="bg-gray-50 rounded-xl p-3"><p class="text-[11px] font-black mb-2">📍 Range - BHU/Station/Market se kitni door</p><div class="flex items-center gap-3"><input type="range" id="rangeFilter" min="0" max="10" value="10" step="0.5" oninput="updateRange(); applyFilter()" class="flex-1 accent-[#ee2e24]"><span id="rangeValue" class="text-xs font-black bg-black text-white px-3 py-1 rounded-full">10km tak (All)</span></div></div>
+<button onclick="toggleFilters()" class="w-full mt-4 bg-[#1ab64f] text-white rounded-lg py-3.5 text-sm font-black">✅ Apply & Dekho</button>
+</div></div>
+
+<div id="bookModal" class="hidden fixed inset-0 bg-black/50 z-[100] flex items-end md:items-center justify-center p-4"><div class="bg-white w-full max-w-md rounded-2xl p-6"><h3 class="font-black text-lg">Book This Stay? 🏠</h3><p class="text-xs text-gray-500 mt-1" id="bookTitle"></p><p class="text-xs font-bold mt-2 text-green-600" id="bookAvailableText"></p><input id="bookName" class="w-full mt-3 border rounded-lg px-3 py-2.5 text-sm" placeholder="Your Name"><input id="bookPhone" class="w-full mt-2 border rounded-lg px-3 py-2.5 text-sm" placeholder="Your Phone"><div class="flex gap-2 mt-4"><button onclick="closeBook()" class="flex-1 border rounded-lg py-3 text-sm font-bold">Cancel</button><button onclick="confirmBooking()" class="flex-1 bg-[#1ab64f] text-white rounded-lg py-3 text-sm font-black">Confirm Booking</button></div></div></div>
+<div id="galleryModal" class="hidden fixed inset-0 bg-black/95 z-[200] flex flex-col items-center justify-center p-3"><button onclick="closeGallery()" class="absolute top-4 right-4 text-white text-xl w-10 h-10 bg-white/20 rounded-full">✕</button><button onclick="prevImg()" class="absolute left-3 top-1/2 text-white text-3xl w-10 h-10 bg-white/20 rounded-full">‹</button><img id="galleryMain" src="" class="max-h-[75vh] max-w-[95vw] rounded-xl object-contain"><div class="mt-4 flex gap-2 overflow-x-auto" id="galleryThumbs"></div><button onclick="nextImg()" class="absolute right-3 top-1/2 text-white text-3xl w-10 h-10 bg-white/20 rounded-full">›</button></div>
+
+<nav class="bottom-nav">
+<button class="bn-btn active" onclick="bnGo(this,'home')"><i class="fa-solid fa-house"></i>Home</button>
+<button class="bn-btn" onclick="bnSearch(this)"><i class="fa-solid fa-magnifying-glass"></i>Search</button>
+<button class="bn-btn" onclick="bnGo(this,'owner')"><i class="fa-solid fa-suitcase"></i>Post</button>
+<button class="bn-btn" onclick="bnOffers(this)"><i class="fa-solid fa-percent"></i>Offers</button>
+<button class="bn-btn" onclick="bnGo(this,'auth')"><i class="fa-solid fa-user"></i>Account</button>
+</nav>
+
+<!-- MENU -->
+<div id="menuBack" onclick="closeMenu()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:500"></div>
+<div id="sideMenu" style="position:fixed;top:0;left:-88%;width:84%;max-width:360px;height:100%;background:#fff;z-index:501;transition:.3s;overflow-y:auto;padding:22px 20px 90px;box-shadow:4px 0 20px rgba(0,0,0,.2)">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:22px">
+    <div style="line-height:1"><span style="font-size:32px;font-weight:900;letter-spacing:-1px;color:#d9232e">ROYO</span> <span style="font-size:17px;font-weight:900">STAYHUB</span></div>
+    <span onclick="closeMenu()" style="font-size:24px;cursor:pointer">✕</span>
+  </div>
+  <div onclick="menuGo('offers')" style="display:flex;gap:18px;padding:16px 0;cursor:pointer"><span style="font-size:24px;width:30px">👑</span><div><p style="margin:0;font-size:18px">Become a ROYO Wizard</p><p style="margin:4px 0 0;color:#777;font-size:14px">Booking par up to 10% tak fayda</p></div></div>
+  <div onclick="menuGo('home')" style="display:flex;gap:18px;padding:16px 0;cursor:pointer"><span style="font-size:24px;width:30px">🏖️</span><div><p style="margin:0;font-size:18px">ROYO TOTAL STAY</p><p style="margin:4px 0 0;color:#777;font-size:14px">Room, PG, Hostel, Flat, Dukan ek jagah</p></div></div>
+  <div onclick="inviteEarn()" style="display:flex;gap:18px;padding:16px 0;cursor:pointer"><span style="font-size:24px;width:30px">👥</span><div><p style="margin:0;font-size:18px">Invite & Earn</p><p style="margin:4px 0 0;color:#777;font-size:14px">Dosto ko bhejo, ROYO Rupee kamao</p></div></div>
+  <div onclick="viewWallet()" style="display:flex;gap:18px;padding:16px 0;cursor:pointer;border-bottom:1px dotted #ccc"><span style="font-size:24px;width:30px">👛</span><div><p style="margin:0;font-size:18px">View wallet</p><p style="margin:4px 0 0;color:#777;font-size:14px">Apna balance dekho</p></div></div>
+  <div onclick="savedRooms()" style="display:flex;gap:18px;padding:18px 0;cursor:pointer"><span style="font-size:24px;width:30px">♡</span><p style="margin:0;font-size:18px">View saved rooms</p></div>
+  <div onclick="needHelp()" style="display:flex;gap:18px;padding:18px 0;cursor:pointer"><span style="font-size:24px;width:30px">❓</span><p style="margin:0;font-size:18px">Need help</p></div>
+  <div onclick="changeLang()" style="display:flex;gap:18px;padding:18px 0;cursor:pointer"><span style="font-size:24px;width:30px">🌐</span><p style="margin:0;font-size:18px">Change language</p></div>
+  <div onclick="privacyPolicy()" style="display:flex;gap:18px;padding:18px 0;cursor:pointer"><span style="font-size:24px;width:30px">🔒</span><p style="margin:0;font-size:18px">View privacy policy</p></div>
+  <h3 style="font-size:24px;font-weight:900;margin:28px 0 10px">Onboard as a partner</h3>
+  <div onclick="menuGo('owner')" style="display:flex;gap:18px;padding:16px 0;cursor:pointer"><span style="font-size:24px;width:30px">👤</span><p style="margin:0;font-size:18px">Travel agent partner</p></div>
+  <div onclick="menuGo('owner')" style="display:flex;gap:18px;padding:16px 0;cursor:pointer"><span style="font-size:24px;width:30px">💼</span><div><p style="margin:0;font-size:18px">ROYO for Business</p><p style="margin:4px 0 0;color:#777;font-size:14px">Dukan aur office ke liye jagah</p></div></div>
+  <h3 style="font-size:24px;font-weight:900;margin:28px 0 10px">Are you a property owner?</h3>
+  <div onclick="menuGo('owner')" style="display:flex;gap:18px;padding:16px 0;cursor:pointer"><span style="font-size:24px;width:30px">🏠</span><div><p style="margin:0;font-size:18px">List your property</p><p style="margin:4px 0 0;color:#777;font-size:14px">Apna room ya dukan live karo</p></div></div>
+  <div onclick="menuGo('auth')" style="display:flex;gap:18px;padding:16px 0;cursor:pointer"><span style="font-size:24px;width:30px">🙂</span><p style="margin:0;font-size:18px">Login / Account</p></div>
+  <div onclick="menuGo('admin')" style="display:flex;gap:18px;padding:16px 0;cursor:pointer"><span style="font-size:24px;width:30px">🛠️</span><p style="margin:0;font-size:18px">Admin Login</p></div>
+</div>
+<script>
+function openMenu(){document.getElementById('menuBack').style.display='block';document.getElementById('sideMenu').style.left='0';}
+function closeMenu(){document.getElementById('menuBack').style.display='none';document.getElementById('sideMenu').style.left='-88%';}
+function menuGo(page){closeMenu();if(page==='offers'){show('home');setTimeout(function(){document.getElementById('stayGrid').scrollIntoView({behavior:'smooth'});alert('👑 ROYO Wizard: Room par up to 44% OFF chal raha hai!');},200);return;}show(page);}
+function inviteEarn(){closeMenu();var text='🏠 ROYO STAYHUB par Ballia, Mau, Ghazipur, Varanasi me Room, PG, Hostel, Flat, Dukan kiraye par dekho 👇\nhttps://ceorbksatyam-dev.github.io/royo/';if(navigator.share){navigator.share({title:'ROYO STAYHUB',text:text}).catch(function(){});}else{window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank');}}
+function viewWallet(){closeMenu();var mobile=localStorage.getItem('royo_mobile');alert(mobile?'👛 Tumhara ROYO Wallet\n\nBalance: ₹1,000 ROYO Money\nMobile: +91 '+mobile:'👛 Pehle mobile number se login karo, phir ₹1,000 ROYO Money milega.');}
+function savedRooms(){closeMenu();alert('♡ Abhi koi room save nahi hai.\nRoom pasand aaye to Share karke apne paas bhej lo.');}
+function needHelp(){closeMenu();alert('❓ Madad chahiye?\n\nRoom ke neeche Call Now dabao, malik se seedha baat hogi.\nRoom dalna hai to neeche Post dabao.');}
+function changeLang(){closeMenu();alert('🌐 Language: Hindi / English\nAbhi website Hindi-English me hi chalegi.');}
+function privacyPolicy(){closeMenu();alert('🔒 ROYO STAYHUB Privacy\n\nTumhara mobile number sirf booking ke liye use hoga.\nHum tumhara number kisi ko bechte nahi hain.');}
+</script>
+<!-- MENU KHATAM -->
+
+<!-- PEHLA PAGE -->
+<div id="firstPage" style="position:fixed;inset:0;z-index:999;background:#fff;padding:28px 24px;display:flex;flex-direction:column">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <div style="line-height:1"><span style="font-size:42px;font-weight:900;letter-spacing:-2px;color:#d9232e">ROYO</span> <span style="font-size:22px;font-weight:900;color:#111">STAYHUB</span></div>
+    <div style="border:1px solid #ddd;border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px">🇮🇳 en⌄</div>
+  </div>
+  <div style="margin-top:auto">
+    <h1 style="font-size:32px;line-height:1.15;font-weight:900;color:#111;margin:0 0 28px">₹1,000 ROYO Money up for grab. Sign up now!</h1>
+    <div style="display:flex;align-items:center;border:1px solid #bbb;border-radius:10px;padding:16px 14px;gap:12px">
+      <span style="font-size:20px;font-weight:700">🇮🇳 +91⌄</span>
+      <span style="width:1px;height:28px;background:#ddd"></span>
+      <input id="firstMobile" type="tel" maxlength="10" placeholder="Enter mobile number" style="border:0;outline:0;font-size:17px;width:100%">
+    </div>
+    <button onclick="firstContinue()" style="width:100%;margin-top:18px;background:#d9232e;color:#fff;border:0;border-radius:10px;padding:17px;font-size:18px;font-weight:800">Continue</button>
+    <div style="display:flex;align-items:center;gap:14px;margin:22px 0;color:#333"><span style="flex:1;border-top:1px dotted #bbb"></span>OR<span style="flex:1;border-top:1px dotted #bbb"></span></div>
+    <button onclick="firstGoogle()" style="width:100%;background:#fff;color:#111;border:1.5px solid #111;border-radius:10px;padding:16px;font-size:17px;font-weight:800"><span style="color:#4285f4;font-size:20px">G</span>&nbsp; Continue with Google</button>
+    <p onclick="closeFirstPage()" style="text-align:center;color:#1673c9;font-size:16px;margin:26px 0 10px;cursor:pointer">I'll signup later</p>
+  </div>
+</div>
+<script>
+function closeFirstPage(){document.getElementById('firstPage').style.display='none';}
+function firstContinue(){var n=document.getElementById('firstMobile').value.replace(/\D/g,'').slice(-10);if(n.length!==10){alert('Sahi 10 number wala mobile number dalo');return;}localStorage.setItem('royo_mobile',n);closeFirstPage();show('home');}
+function firstGoogle(){alert('Google login abhi Firebase me on karna baaki hai. Abhi mobile number se Continue karo.');}
+if(localStorage.getItem('royo_user')||localStorage.getItem('royo_mobile')||new URLSearchParams(location.search).get('room')){closeFirstPage();}
+</script>
+<!-- PEHLA PAGE KHATAM -->
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js";
+import { getFirestore, collection, addDoc, onSnapshot, deleteDoc, doc, updateDoc, increment, getDoc } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js";
+const firebaseConfig = { apiKey: "AIzaSyDpR-ydEQWVCylOpJtOEbxrR9WnkuGErsk", authDomain: "royo-stayhub.firebaseapp.com", projectId: "royo-stayhub", storageBucket: "royo-stayhub.firebasestorage.app", messagingSenderId: "1028107929716", appId: "1:1028107929716:web:63286045ad3911f60de921" };
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+const IMGBB_KEY = "9942349a7ed68e7faa8a9e9044f7ef0d";
+let curDist='all', curCat='all', curFor='all', curPersons='all', currentBooking=null, selectedFiles=[];
+window.gImgs=[]; let gIndex=0;
+function isLoggedIn(){ return localStorage.getItem('royo_user')!== null; }
+window.clearAllFilters = ()=>{ curDist='all'; curCat='all'; curFor='all'; curPersons='all'; document.getElementById('rangeFilter').value=10; document.getElementById('searchInput').value=''; document.querySelectorAll('.cat-btn').forEach(b=>b.className='cat-btn px-4 py-2 bg-white border rounded-full text-xs font-bold'); document.querySelector('[data-cat="all"]').className='cat-btn px-4 py-2 bg-[#ee2e24] text-white rounded-full text-xs font-bold'; document.querySelectorAll('.for-btn').forEach(b=>b.className='for-btn px-4 py-2 bg-white border rounded-full text-xs font-bold'); document.querySelector('[data-for="all"]').className='for-btn px-4 py-2 bg-black text-white rounded-full text-xs font-bold'; document.querySelectorAll('.persons-btn').forEach(b=>b.className='persons-btn px-3 py-2 bg-white border rounded-full text-xs font-bold'); document.querySelector('[data-persons="all"]').className='persons-btn px-3 py-2 bg-[#1ab64f] text-white rounded-full text-xs font-bold'; document.getElementById('step2').classList.add('hidden'); document.getElementById('step3').classList.add('hidden'); updateRange(); applyFilter(); }
+window.setDistValue = (dist)=>{curDist=dist; applyFilter();}
+window.setDist = (btn)=>{curDist=btn.dataset.dist; applyFilter();}
+window.setCat = (btn)=>{curCat=btn.dataset.cat; document.querySelectorAll('.cat-btn').forEach(b=>b.className='cat-btn px-4 py-2 bg-white border rounded-full text-xs font-bold'); btn.className='cat-btn px-4 py-2 bg-[#ee2e24] text-white rounded-full text-xs font-bold'; applyFilter();}
+window.setFor = (btn)=>{curFor=btn.dataset.for; document.querySelectorAll('.for-btn').forEach(b=>b.className='for-btn px-4 py-2 bg-white border rounded-full text-xs font-bold'); btn.className='for-btn px-4 py-2 bg-black text-white rounded-full text-xs font-bold'; applyFilter();}
+window.setPersons = (btn)=>{curPersons=btn.dataset.persons; document.querySelectorAll('.persons-btn').forEach(b=>b.className='persons-btn px-3 py-2 bg-white border rounded-full text-xs font-bold'); btn.className='persons-btn px-3 py-2 bg-[#1ab64f] text-white rounded-full text-xs font-bold'; applyFilter();}
+window.setCatStep = (btn)=>{ setCat(btn); document.getElementById('step2').classList.remove('hidden'); }
+window.setForStep = (btn)=>{ setFor(btn); document.getElementById('step3').classList.remove('hidden'); }
+window.setPersonsStep = (btn)=>{ setPersons(btn); }
+window.updateRange = ()=>{ const v=document.getElementById('rangeFilter').value; document.getElementById('rangeValue').innerText=v==10?"10km tak (All)":v+"km tak"; const active=[]; if(curDist!='all') active.push(curDist); if(curCat!='all') active.push(curCat); if(curFor!='all') active.push(curFor); if(curPersons!='all') active.push(curPersons+'P'); document.getElementById('filterCount').innerText=active.length?active.join(', '):'All'; }
+window.applyFilter = ()=>{ const search=document.getElementById('searchInput').value.toLowerCase(); const maxRange=parseFloat(document.getElementById('rangeFilter').value)||10; let count=0; const active=[]; if(curDist!='all') active.push(curDist); if(curCat!='all') active.push(curCat); if(curFor!='all') active.push(curFor); if(curPersons!='all') active.push(curPersons+' Persons'); document.getElementById('filterCount').innerText=active.length?active.join(', '):'All'; document.querySelectorAll('.stay-card').forEach(card=>{ const d=card.dataset.dist, c=card.dataset.cat, f=card.dataset.for, t=card.dataset.title; const p=card.dataset.persons; const dist=parseFloat(card.dataset.distance)||0; const matchPersons=(curPersons==='all'||p===curPersons||(curPersons==='10'&&parseInt(p)>=6)); if((curDist==='all'||d===curDist)&&(curCat==='all'||c===curCat)&&(curFor==='all'||f===curFor)&&(!search||t.includes(search))&&(dist<=maxRange)&&matchPersons){card.style.display=''; count++;} else {card.style.display='none';} }); document.getElementById('resultCount').innerText=count; }
+window.doSignup = ()=>{ const name=document.getElementById('uName').value, mobile=document.getElementById('uMobile').value, email=document.getElementById('uEmail').value; if(!name||!mobile||!email){alert("Bharo"); return;} localStorage.setItem('royo_user', JSON.stringify({name,mobile,email})); document.getElementById('authForm').classList.add('hidden'); document.getElementById('userInfo').classList.remove('hidden'); document.getElementById('displayName').innerText=name; document.getElementById('displayEmail').innerText=email; show('home');}
+window.logout = ()=>{localStorage.removeItem('royo_user');localStorage.removeItem('royo_mobile'); location.reload();}
+window.checkAdmin = ()=>{ if(document.getElementById('adminPass').value==='royo123'){localStorage.setItem('royo_admin','true'); document.getElementById('adminLoginBox').classList.add('hidden'); document.getElementById('adminPanel').classList.remove('hidden');} else {alert('Wrong');}}
+window.logoutAdmin = ()=>{localStorage.removeItem('royo_admin'); location.reload();}
+if(localStorage.getItem('royo_admin')){ document.getElementById('adminLoginBox').classList.add('hidden'); document.getElementById('adminPanel').classList.remove('hidden');}
+const saved=localStorage.getItem('royo_user'); if(saved){ const u=JSON.parse(saved); document.getElementById('authForm').classList.add('hidden'); document.getElementById('userInfo').classList.remove('hidden'); document.getElementById('displayName').innerText=u.name; document.getElementById('displayEmail').innerText=u.email; }
+show('home');
+document.getElementById('pImage').addEventListener('change', e=>{ let newFiles=[...e.target.files]; selectedFiles=[...selectedFiles,...newFiles].slice(0,4); const preview=document.getElementById('imgPreview'); preview.innerHTML=''; if(selectedFiles.length>0){ preview.classList.remove('hidden'); document.getElementById('clearPhotoBtn').classList.remove('hidden'); selectedFiles.forEach((f,i)=>{ preview.innerHTML+=`<div class="relative"><img src="${URL.createObjectURL(f)}" class="w-full h-20 object-cover rounded-xl border-2 border-red-200"><span onclick="removePhoto(${i})" class="absolute -top-2 -right-2 bg-red-600 text-white w-5 h-5 rounded-full text-[10px] flex items-center justify-center cursor-pointer">✕</span></div>`; }); } e.target.value=''; });
+window.removePhoto = (i)=>{ selectedFiles.splice(i,1); const preview=document.getElementById('imgPreview'); preview.innerHTML=''; selectedFiles.forEach((f,idx)=>{ preview.innerHTML+=`<div class="relative"><img src="${URL.createObjectURL(f)}" class="w-full h-20 object-cover rounded-xl border-2 border-red-200"><span onclick="removePhoto(${idx})" class="absolute -top-2 -right-2 bg-red-600 text-white w-5 h-5 rounded-full text-[10px] flex items-center justify-center cursor-pointer">✕</span></div>`; }); if(selectedFiles.length==0){ preview.classList.add('hidden'); document.getElementById('clearPhotoBtn').classList.add('hidden'); } }
+window.clearPhotos = ()=>{ selectedFiles=[]; document.getElementById('imgPreview').innerHTML=''; document.getElementById('imgPreview').classList.add('hidden'); document.getElementById('clearPhotoBtn').classList.add('hidden'); }
+function compressImage(file){ return new Promise((resolve)=>{ const img=new Image(); img.onload=()=>{ const canvas=document.createElement('canvas'); const MAX=800; let w=img.width,h=img.height; if(w>h){ if(w>MAX){h*=MAX/w; w=MAX;}} else {if(h>MAX){w*=MAX/h; h=MAX;}} canvas.width=w; canvas.height=h; canvas.getContext('2d').drawImage(img,0,0,w,h); canvas.toBlob(b=>resolve(b),'image/jpeg',0.6); }; img.src=URL.createObjectURL(file); }); }
+async function uploadToImgBB(file){ const small=await compressImage(file); const form=new FormData(); form.append("image", small); const res=await fetch(`https://api.imgbb.com/1/upload?key=${IMGBB_KEY}`, {method:"POST", body:form}); const data=await res.json(); if(data.success) return data.data.url; else throw new Error("Upload failed"); }
+window.openGallery = (imgs, idx)=>{ window.gImgs=imgs; gIndex=idx||0; document.getElementById('galleryMain').src=window.gImgs[gIndex]; document.getElementById('galleryThumbs').innerHTML=window.gImgs.map((im,i)=>`<img onclick="openGallery(window.gImgs,${i})" src="${im}" class="w-14 h-14 rounded-lg object-cover border-2 ${i===gIndex?'border-white':'border-transparent'} cursor-pointer">`).join(''); document.getElementById('galleryModal').classList.remove('hidden'); }
+window.closeGallery=()=>document.getElementById('galleryModal').classList.add('hidden');
+window.nextImg=()=>{ gIndex=(gIndex+1)%window.gImgs.length; openGallery(window.gImgs,gIndex); }
+window.prevImg=()=>{ gIndex=(gIndex-1+window.gImgs.length)%window.gImgs.length; openGallery(window.gImgs,gIndex); }
+window.shareRoom = (id, title, rent, area, persons)=>{ const realLink="https://ceorbksatyam-dev.github.io/royo/?room="+id; const text=`🏠 ${title}\n💰 Rent: Rs.${rent}/month (Malik ke hisab se)\n👥 ${persons} Person(s)\n📍 ${area}\n\nROYO STAYHUB pe ye wala room dekho 👇\n${realLink}`; if(navigator.share){ navigator.share({title:title, text:text, url:realLink}).catch(()=>{}); } else { window.open(`https://wa.me/?text=${encodeURIComponent(text)}`,'_blank'); } }
+function getOccupancyLabel(num, forType){ const n=parseInt(num); const type=forType==='boy'?'Boy':forType==='girl'?'Girl':forType==='family'?'Family':'Other'; if(n==1) return `👤 Single ${type}`; if(n==2) return `👥 Double ${type} (2)`; if(n==3) return `👥 Triple ${type} (3)`; return `👥 ${n} ${type}s (${n} Persons)`; }
+let sharedRoomOpened=false;
+function openSharedRoom(){
+  if(sharedRoomOpened) return;
+  const rid=new URLSearchParams(location.search).get('room');
+  if(!rid) return;
+  const el=document.getElementById('room-'+rid);
+  if(!el) return;
+  sharedRoomOpened=true;
+  show('home');
+  el.style.display='';
+  setTimeout(()=>{ el.scrollIntoView({behavior:'smooth', block:'start'}); el.style.outline='4px solid #ee2e24'; setTimeout(()=>{ el.style.outline=''; },4000); },600);
+}
+onSnapshot(collection(db, "properties"), (snapshot)=>{
+ const grid=document.getElementById('stayGrid'); const adminGrid=document.getElementById('adminGrid'); const loadMsg=document.getElementById('loadingMsg'); if(loadMsg) loadMsg.style.display='none'; grid.innerHTML=""; adminGrid.innerHTML=""; if(snapshot.empty){ document.getElementById('resultCount').innerText="0"; grid.innerHTML='<div class="bg-white rounded-xl p-10 text-center text-sm text-gray-500">Abhi koi room live nahi hai. Pehla room POST karo.</div>'; return; }
+ snapshot.forEach(docSnap=>{
+  const p=docSnap.data(); const id=docSnap.id; const imgs=p.images&&p.images.length?p.images:(p.image?[p.image]:[]); const firstImg=imgs[0]||'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500'; const forIcon=p.suitableFor==='boy'?'👦 Boy':p.suitableFor==='girl'?'👧 Girl':p.suitableFor==='family'?'👨‍👩‍👧‍👦 Family':'👤 Other'; const total=p.totalRooms||1; const avail=(p.availableRooms!==undefined)?p.availableRooms:1; const distVal=p.distance||1; const distFrom=p.distanceFrom||"BHU"; const floorVal=p.floor||"Ground Floor"; const persons=p.persons||1; const occupancyText=p.type==='dukan'?'🏪 Dukan':getOccupancyLabel(persons, p.suitableFor); const isFullyBooked=avail<=0; let statusBadge=isFullyBooked?'🔴 FULLY BOOKED':avail===1?`🟡 LAST 1 LEFT / ${total}`:`🟢 ${avail}/${total} Available`; let statusColor=isFullyBooked?'bg-red-600':avail===1?'bg-yellow-500 text-black':'bg-[#1ab64f]'; const mapQuery=encodeURIComponent((p.location||'')+' '+p.area); const oldRent=Math.round((parseInt(p.rent)||5000)*1.8); const feats=(p.features&&p.features.length?p.features:['WiFi','AC']).map(f=>`<span class="bg-gray-100 px-2 py-1 rounded text-[10px] font-bold">✓ ${f}</span>`).join(' '); const cleanPhone=String(p.phone||'').replace(/\D/g,'').slice(-10);
+  grid.innerHTML+=`<div id="room-${id}" class="stay-card bg-white rounded-xl overflow-hidden shadow-sm border w-full" data-dist="${p.district}" data-cat="${p.type}" data-for="${p.suitableFor||'other'}" data-persons="${persons}" data-title="${(p.title+' '+p.area+' '+p.district+' '+p.type).toLowerCase()}" data-distance="${distVal}">
+  <div class="relative w-full"><img id="main-${id}" onclick='openGallery(${JSON.stringify(imgs)},0)' src="${firstImg}" class="h-56 w-full object-cover block cursor-zoom-in ${isFullyBooked?'grayscale':''}">
+  <span class="absolute top-3 left-3 bg-[#ee2e24] text-white text-[10px] px-2.5 py-1 rounded font-black">ROYO STAYHUB</span>
+  <span class="absolute top-3 right-3 bg-white/95 text-[10px] px-2 py-1 rounded font-bold">📸 ${imgs.length}</span>
+  <span class="absolute bottom-3 left-3 ${statusColor} text-white text-[10px] px-3 py-1 rounded font-black">${statusBadge}</span>
+  <span class="absolute bottom-3 right-3 bg-black/70 text-white text-[10px] px-2 py-1 rounded font-bold">📍 ${distFrom} se ${distVal}km</span></div>
+  <div class="p-4 w-full">
+  <div class="flex items-center gap-2"><span class="bg-[#1ab64f] text-white text-[11px] font-black px-2 py-0.5 rounded">4.5 ★</span><span class="text-[11px] text-gray-500 font-semibold">(${total*12} Ratings) • ${forIcon}</span></div>
+  <h4 class="font-black text-[17px] mt-2 leading-tight">${p.title}</h4>
+  <p class="text-xs text-gray-500 mt-1">📍 ${p.area}, ${p.city} • ${p.district}</p>
+  <p class="text-[11px] text-gray-600 mt-1 font-semibold">${p.type.toUpperCase()} • 🏠 ${floorVal} • ${occupancyText}</p>
+  <div class="flex gap-1.5 mt-3 flex-wrap">${feats}<span class="bg-gray-100 px-2 py-1 rounded text-[10px] font-bold">✓ Pay at Property</span></div>
+  <div class="flex gap-2 mt-3 overflow-x-auto w-full pb-1 no-scrollbar">${imgs.map((im,i)=>`<img onclick="document.getElementById('main-${id}').src='${im}'" src="${im}" class="w-14 h-11 min-w-[56px] rounded object-cover border cursor-pointer">`).join('')}</div>
+  <div class="border-t mt-3 pt-3 flex items-end justify-between">
+  <div><p class="text-[11px] text-gray-400"><del>₹${oldRent}</del> <span class="text-[#1ab64f] font-black">44% off</span></p><p class="text-[24px] leading-none font-black">₹${p.rent}<span class="text-[11px] text-gray-500 font-bold"> /month</span></p><p class="text-[10px] text-gray-400 mt-1">Rent owner ke hisab se</p></div>
+  </div>
+  <div class="grid grid-cols-2 gap-2 mt-3"><a href="https://www.google.com/maps/search/?api=1&query=${mapQuery}" target="_blank" class="text-center border border-gray-300 rounded-lg py-2.5 text-[11px] font-black">🗺️ View Map</a><button onclick="shareRoom('${id}','${p.title.replace(/'/g, "\\'")}','${p.rent}','${p.area}','${persons}')" class="border border-gray-300 rounded-lg py-2.5 text-[11px] font-black">📤 Share</button></div>
+  <div class="grid grid-cols-2 gap-2 mt-2 w-full"><a href="tel:+91${cleanPhone}" onclick="callNow('${cleanPhone}');return false;" class="text-center border-2 border-[#ee2e24] text-[#ee2e24] rounded-lg py-3 text-xs font-black">📞 Call Now</a><button onclick="openBook('${id}','${p.title.replace(/'/g, "\\'")}','${cleanPhone}', ${total}, ${avail})" class="bg-[#1ab64f] text-white rounded-lg py-3 text-xs font-black w-full">Book Now</button></div>
+  </div></div>`;
+  adminGrid.innerHTML+=`<div class="bg-white rounded-xl overflow-hidden shadow-sm border"><img src="${firstImg}" class="h-28 w-full object-cover ${isFullyBooked?'grayscale':''}"><div class="p-3"><h4 class="font-bold text-sm">${p.title}</h4><p class="text-xs">₹${p.rent} • ${occupancyText} • ${statusBadge}</p><div class="flex gap-1 mt-2"><button onclick="updateAvail('${id}', 1)" class="flex-1 bg-[#1ab64f] text-white rounded-lg py-2 text-xs font-bold">+1 Khali</button><button onclick="updateAvail('${id}', -1)" class="flex-1 bg-yellow-500 text-white rounded-lg py-2 text-xs font-bold">-1 Book</button></div><button onclick="deleteProperty('${id}')" class="w-full mt-2 bg-red-600 text-white rounded-lg py-2 text-xs font-black">DELETE</button></div></div>`;
+ });
+ applyFilter();
+ openSharedRoom();
+});
+window.deleteProperty = async (id)=>{ if(!confirm('Delete?')) return; await deleteDoc(doc(db, "properties", id)); }
+window.updateAvail = async (id, change)=>{ const ref=doc(db, "properties", id); await updateDoc(ref, { availableRooms: increment(change) }); }
+window.postProperty = async ()=>{ const title=document.getElementById('pTitle').value, phone=document.getElementById('pPhone').value; if(!title||!phone){alert("Bharo"); return;} if(selectedFiles.length===0){alert("Kam se kam 1 photo daalo"); return;} const totalRooms=parseInt(document.getElementById('pTotal').value)||1; let availableRooms=parseInt(document.getElementById('pAvailable').value); if(isNaN(availableRooms)) availableRooms=totalRooms; const persons=parseInt(document.getElementById('pPersons').value)||1; const feats=[...document.querySelectorAll('.feat:checked')].map(c=>c.value); const btn=document.getElementById('postBtn'); btn.innerText="⚡ Uploading..."; btn.disabled=true; try{ const urls=await Promise.all(selectedFiles.map(f=>uploadToImgBB(f))); await addDoc(collection(db, "properties"), { type:document.getElementById('pType').value, district:document.getElementById('pDist').value, suitableFor:document.getElementById('pFor').value, persons:persons, city:document.getElementById('pCity').value||document.getElementById('pDist').value, area:document.getElementById('pArea').value||"UP", rent:document.getElementById('pRent').value||"5000", phone, title, location:document.getElementById('pLocation').value, features:feats, images:urls, image:urls[0], totalRooms:totalRooms, availableRooms:availableRooms, distance:parseFloat(document.getElementById('pDistance').value)||1, distanceFrom:document.getElementById('pDistanceFrom').value||"BHU", floor:document.getElementById('pFloor').value||"Ground Floor", createdAt:new Date() }); alert(`Live ho gaya!`); clearPhotos(); show('home'); }catch(e){alert("Error: "+e.message);} btn.innerText="🚀 Post Now - Rent Malik ke hisab se"; btn.disabled=false; }
+window.openBook = (id,title,ownerPhone, total, avail)=>{ currentBooking={id,title,ownerPhone, total, avail}; document.getElementById('bookTitle').innerText=title; document.getElementById('bookAvailableText').innerText=`${avail}/${total} khali hain`; const u=localStorage.getItem('royo_user'); if(u){try{const user=JSON.parse(u);document.getElementById('bookName').value=user.name||'';document.getElementById('bookPhone').value=user.mobile||'';}catch(e){}} else if(localStorage.getItem('royo_mobile')){document.getElementById('bookPhone').value=localStorage.getItem('royo_mobile');} document.getElementById('bookModal').classList.remove('hidden');}
+window.closeBook = ()=>document.getElementById('bookModal').classList.add('hidden');
+window.confirmBooking = async ()=>{ const name=document.getElementById('bookName').value, phone=document.getElementById('bookPhone').value; if(!name||!phone){alert("Bharo"); return;} const propRef=doc(db, "properties", currentBooking.id); const propSnap=await getDoc(propRef); if(!propSnap.exists()){ alert("Room nahi hai"); return; } if(propSnap.data().availableRooms<=0){ alert("FULLY BOOKED!"); closeBook(); return; } await addDoc(collection(db, "bookings"), {propertyId:currentBooking.id, propertyTitle:currentBooking.title, ownerPhone:currentBooking.ownerPhone, customerName:name, customerPhone:phone, createdAt:new Date()}); await updateDoc(propRef, { availableRooms:increment(-1) }); const ownerNum=String(currentBooking.ownerPhone||'').replace(/\D/g,'').slice(-10); const msg=`Hi, ROYO STAYHUB se booking:%0AProperty: ${currentBooking.title}%0ACustomer: ${name} - ${phone}`; closeBook(); window.open(`https://wa.me/91${ownerNum}?text=${msg}`, '_blank'); }
+</script>
+</body>
+</html>
